@@ -1,9 +1,10 @@
 {
 	"group/system-revealer": {
 		"orientation": "inherit",
-		"modules": ["temperature", "memory", "disk"],
+		"modules": ["image#chevron", "temperature", "cpu"],
 		"drawer": {
 			"start-expanded": false,
+			"transition-duration": 250,
 			"transition-left-to-right": false,
 			"children-class": "inner",
 			"click-to-reveal": true

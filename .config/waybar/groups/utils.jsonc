@@ -2,6 +2,7 @@
 	"group/utils": {
 		"orientation": "inherit",
 		"modules": [
+			"custom/pacman",
 			"custom/todo",
 			"custom/cups",
 			"custom/uxplay",

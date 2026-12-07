@@ -23,8 +23,5 @@ ShellRoot {
     osd: osd
   }
 
-  Process {
-    running: true
-    command: ["waybar", "--config", "/home/andrea/.config/waybar/hypr-config.jsonc"]
-  }
+  WaybarService {}
 }

@@ -1,4 +1,9 @@
 {
+	"image#chevron": {
+		"path": "$HOME/.config/waybar/icons/chevron.svg",
+		"size": 16,
+		"tooltip": false
+	},
 	"include": [
 		"./groups/connections.jsonc",
 		"./groups/misc.jsonc",

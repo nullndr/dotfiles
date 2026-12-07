@@ -1,6 +1,6 @@
 {
 	"group/system": {
 		"orientation": "inherit",
-		"modules": ["group/system-revealer", "cpu"]
+		"modules": ["group/system-revealer", "memory", "disk"]
 	}
 }
