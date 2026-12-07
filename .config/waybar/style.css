@@ -233,6 +233,8 @@ menu menuitem arrow:dir(ltr) {
 	background-color: @accent;
 }
 
+#pulseaudio,
+#memory,
 #workspaces button,
 #connections > widget > *,
 #utils > widget > *,
@@ -247,10 +249,6 @@ menu menuitem arrow:dir(ltr) {
 #connections :last-child > *,
 #utils :last-child > * {
 	margin-right: 0;
-}
-
-#image.chevron {
-	color: @text_primary;
 }
 
 #image.chevron image {
