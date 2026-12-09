@@ -1,0 +1,154 @@
+{
+	"[c]": {
+		"editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+	},
+	"[cpp]": {
+		"editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+	},
+	"[elixir]": {
+		"editor.defaultFormatter": "elixir-lsp.elixir-ls"
+	},
+	"[html]": {
+		"editor.defaultFormatter": "vscode.html-language-features"
+	},
+	"[ini]": {},
+	"[javascript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[phoenix-heex]": {
+		"editor.defaultFormatter": "elixir-lsp.elixir-ls"
+	},
+	"[python]": {
+		"editor.codeActionsOnSave": {
+			"source.fixAll.ruff": "explicit",
+			"source.organizeImports.ruff": "explicit"
+		},
+		"editor.defaultFormatter": "charliermarsh.ruff",
+		"editor.formatOnSave": true
+	},
+	"[qml]": {
+		"editor.defaultFormatter": "theqtcompany.qt-qml"
+	},
+	"[ruby]": {},
+	"[shellscript]": {
+		"editor.defaultFormatter": "mads-hartmann.bash-ide-vscode"
+	},
+	"[toml]": {
+		"editor.defaultFormatter": "tamasfe.even-better-toml"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[xml]": {
+		"editor.defaultFormatter": "redhat.vscode-xml"
+	},
+	"breadcrumbs.showArrays": false,
+	"editor.accessibilitySupport": "off",
+	"editor.autoClosingBrackets": "always",
+	"editor.autoClosingComments": "always",
+	"editor.autoClosingDelete": "always",
+	"editor.autoClosingOvertype": "always",
+	"editor.autoClosingQuotes": "always",
+	"editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+	"editor.codeActionsOnSave": {
+		"source.addMissingImports.ts": "explicit",
+		"source.fixAll.biome": "explicit",
+		"source.organizeImports.biome": "explicit",
+		"source.removeUnusedImports": "explicit"
+	},
+	"editor.codeActionWidget.includeNearbyQuickFixes": false,
+	"editor.codeActionWidget.showHeaders": false,
+	"editor.copyWithSyntaxHighlighting": false,
+	"editor.cursorSmoothCaretAnimation": "off",
+	"editor.defaultFormatter": "biomejs.biome",
+	"editor.fontFamily": "Symbols Nerd Font",
+	"editor.fontLigatures": true,
+	"editor.fontVariations": false,
+	"editor.formatOnPaste": true,
+	"editor.formatOnSave": true,
+	"editor.inlineSuggest.enabled": true,
+	"editor.maxTokenizationLineLength": 900000000,
+	"editor.tabSize": 2,
+	"editor.unicodeHighlight.ambiguousCharacters": false,
+	"evenBetterToml.formatter.alignComments": true,
+	"evenBetterToml.formatter.alignEntries": true,
+	"evenBetterToml.formatter.arrayAutoExpand": true,
+	"evenBetterToml.formatter.arrayTrailingComma": true,
+	"evenBetterToml.formatter.indentEntries": true,
+	"evenBetterToml.formatter.indentTables": true,
+	"evenBetterToml.formatter.inlineTableExpand": true,
+	"evenBetterToml.formatter.reorderArrays": true,
+	"evenBetterToml.formatter.reorderKeys": true,
+	"evenBetterToml.formatter.trailingNewline": true,
+	"explorer.compactFolders": false,
+	"explorer.confirmDelete": false,
+	"explorer.confirmDragAndDrop": false,
+	"explorer.confirmPasteNative": false,
+	"extensions.experimental.affinity": {
+		"asvetliakov.vscode-neovim": 1
+	},
+	"extensions.ignoreRecommendations": true,
+	"files.autoSave": "afterDelay",
+	"files.autoSaveDelay": 0,
+	"js/ts.tsserver.maxMemory": 4000,
+	"js/ts.updateImportsOnFileMove.enabled": "always",
+	"json.schemaDownload.trustedDomains": {
+		"https://biomejs.dev": true,
+		"https://developer.microsoft.com/json-schemas/": true,
+		"https://json-schema.org/": true,
+		"https://json.schemastore.org/": true,
+		"https://raw.githubusercontent.com/devcontainers/spec/": true,
+		"https://raw.githubusercontent.com/microsoft/vscode/": true,
+		"https://schemastore.azurewebsites.net/": true,
+		"https://www.schemastore.org/": true
+	},
+	"material-icon-theme.folders.theme": "specific",
+	"qt-core.additionalQtPaths": [
+		{
+			"name": "Qt-5.15.19-linux-g++-x86_64_from_PATH",
+			"path": "/usr/sbin/qmake"
+		}
+	],
+	"qt-qml.qmlls.useQmlImportPathEnvVar": true,
+	"redhat.telemetry.enabled": false,
+	"security.workspace.trust.enabled": false,
+	"telemetry.feedback.enabled": false,
+	"telemetry.telemetryLevel": "off",
+	"vim.commandLineModeKeyBindings": [],
+	"vim.insertModeKeyBindings": [
+		{
+			"after": ["<Esc>"],
+			"before": ["j", "k"]
+		}
+	],
+	"vim.overrideCopy": true,
+	"vim.useCtrlKeys": false,
+	"vim.useSystemClipboard": true,
+	"window.menuBarVisibility": "toggle",
+	"window.titleBarStyle": "native",
+	"wolfram.systemPath": "/usr/local/bin/WolframKernel",
+	"workbench.activityBar.location": "hidden",
+	"workbench.colorTheme": "The Best Theme",
+	"workbench.editor.enablePreview": false,
+	"workbench.editorAssociations": {
+		"{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
+		"*.lockb": "default",
+		"*.qrc": "qt-core.qrcEditor"
+	},
+	"workbench.iconTheme": "material-icon-theme",
+	"workbench.layoutControl.enabled": false,
+	"workbench.list.openMode": "doubleClick",
+	"workbench.navigationControl.enabled": false,
+	"workbench.settings.applyToAllProfiles": [],
+	"workbench.startupEditor": "none",
+	"workbench.tree.expandMode": "doubleClick"
+}
